@@ -69,16 +69,16 @@ Complete this section after running the notebook:
 
 | Check | Result |
 |---|---|
-| Raw file name | [FILL IN] |
-| Raw number of rows | [FILL IN] |
-| Raw number of columns | [FILL IN] |
-| Exact duplicate rows found | [FILL IN] |
-| Exact duplicate rows removed | [FILL IN] |    
-| Rows with missing/invalid frequency count removed | [FILL IN] |
-| Rows with unknown/invalid target excluded | [FILL IN] |
-| Rows retained after cleaning | [FILL IN] |
-| Sum of `count` after cleaning | [FILL IN] |
-| Predictor unknown codes converted to missing | [DESCRIBE] |
+| Raw file name | BCSC_risk_factors_summarized_3_092020 |
+| Raw number of rows | 509410 |
+| Raw number of columns | 13 |
+| Exact duplicate rows found | 0 |
+| Exact duplicate rows removed | 0 |    
+| Rows with missing/invalid frequency count removed | 0 |
+| Rows with unknown/invalid target excluded | 124208 |
+| Rows retained after cleaning | 385202 |
+| Sum of `count` after cleaning | 1670171 |
+| Predictor unknown codes converted to missing | Unknown target values were excluded, while code `9` was converted to missing only in predictors where it means unknown. Age-group code `9` was retained because it is valid. Missing predictor values are imputed inside the training pipeline to prevent data leakage. |
 | Imputation method | Most-frequent imputation for categorical features, fitted on training data only |
 
 Do not fill in these values until the notebook has been executed using th   e actual CSV.
