@@ -81,8 +81,6 @@ Complete this section after running the notebook:
 | Predictor unknown codes converted to missing | Unknown target values were excluded, while code `9` was converted to missing only in predictors where it means unknown. Age-group code `9` was retained because it is valid. Missing predictor values are imputed inside the training pipeline to prevent data leakage. |
 | Imputation method | Most-frequent imputation for categorical features, fitted on training data only |
 
-Do not fill in these values until the notebook has been executed using th   e actual CSV.
-
 ### 6. Intended analytical use and limitations
 
 The project is an educational classification and exploratory analysis. It classifies records by **recorded prior breast cancer history**. It does not predict future breast cancer incidence, recurrence, or an individual's medical outcome. Because the data are aggregated, a row represents a combination of covariates and a frequency count rather than one identifiable patient. Model results and evaluation must account for the frequency count, and the study must not claim individual-level clinical validity.
